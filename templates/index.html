@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% block title %}Book Recommender{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero-section mb-5">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-7 text-white">
+            <h1 class="fw-bold mb-3">
+                Book Recommendation System
+            </h1>
+            <p class="lead opacity-90 mb-4">
+                Sistem rekomendasi buku berbasis <b>Big Data</b> menggunakan
+                <b>Collaborative Filtering (ALS)</b> dan <b>PySpark</b>.
+                Temukan buku favorit Anda berdasarkan preferensi pengguna lain.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mt-4">
+                <div class="stat-box">
+                    <h4>1M+</h4>
+                    <small>Ratings</small>
+                </div>
+                <div class="stat-box">
+                    <h4>270K+</h4>
+                    <small>Users</small>
+                </div>
+                <div class="stat-box">
+                    <h4>270K+</h4>
+                    <small>Books</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEARCH CARD -->
+        <div class="col-lg-5">
+            <div class="card search-card shadow-lg">
+                <div class="card-body">
+                    <h5 class="fw-bold mb-3">🔍 Cari Rekomendasi Buku</h5>
+
+                    <form action="/recommend" method="POST">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">User ID</label>
+                            <input type="number" name="user_id"
+                                   class="form-control form-control-lg"
+                                   placeholder="Contoh: 158304" required>
+                        </div>
+
+                        <small class="text-muted d-block mb-3">
+                            💡 User ID diambil dari data pengguna yang memiliki rating
+                        </small>
+
+                        <button class="btn btn-primary btn-lg w-100">
+                            Lihat Rekomendasi
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE SECTION -->
+<section class="mt-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold mb-3">Fitur Unggulan</h2>
+        <p class="text-muted">Teknologi yang digunakan dalam sistem rekomendasi ini</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="feature-card h-100 text-center">
+                <div class="mb-3" style="font-size: 3rem;">📊</div>
+                <h5>Big Data Processing</h5>
+                <p>
+                    Dataset besar diproses menggunakan Apache Spark
+                    untuk menangani jutaan interaksi pengguna dan buku.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card h-100 text-center">
+                <div class="mb-3" style="font-size: 3rem;">🤖</div>
+                <h5>Collaborative Filtering</h5>
+                <p>
+                    Model mempelajari kesamaan preferensi antar pengguna
+                    menggunakan algoritma ALS (Alternating Least Squares).
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="feature-card h-100 text-center">
+                <div class="mb-3" style="font-size: 3rem;">🌐</div>
+                <h5>Web Visualization</h5>
+                <p>
+                    Hasil rekomendasi ditampilkan melalui aplikasi web
+                    berbasis Flask & Bootstrap dengan UI modern.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h4 class="mb-3">Tentang Proyek</h4>
+
+        <p>
+            Proyek ini merupakan tugas akhir mata kuliah <b>Big Data</b>
+            yang bertujuan untuk membangun sistem rekomendasi buku
+            menggunakan teknik <b>Collaborative Filtering</b>.
+        </p>
+
+        <h5>Dataset</h5>
+        <p class="text-muted">
+            Dataset yang digunakan adalah <b>Book-Crossing Dataset</b> yang
+            berisi data pengguna, buku, dan rating.
+        </p>
+
+        <h5>Metode</h5>
+        <ul class="text-muted">
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Collaborative Filtering</li>
+            <li>Algoritma ALS (PySpark)</li>
+        </ul>
+
+        <h5>Implementasi</h5>
+        <p class="text-muted">
+            Model dibangun menggunakan PySpark di Google Colab.
+            Hasil rekomendasi disimpan dalam file CSV dan digunakan
+            sebagai input aplikasi web berbasis Flask.
+        </p>
+
+        <h5>Anggota Kelompok</h5>
+        <ul class="text-muted">
+            <li>Daru Jinan Najmi - K3522016</li>
+            <li>Ridwanul Bakhri - K3522068</li>
+            <li>Roy Harwa Masato Fujino - K3522073</li>
+            <li>Abdoulbassit Abbagana Oumar - K3522087</li>
+        </ul>
+    </div>
+</div>
+
+{% endblock %}
